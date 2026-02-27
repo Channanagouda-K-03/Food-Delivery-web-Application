@@ -1,0 +1,30 @@
+# ======================
+# Eclipse files
+# ======================
+.metadata
+.project
+.classpath
+.settings/
+
+# ======================
+# Build folders
+# ======================
+build/
+bin/
+target/
+
+# ======================
+# Server runtime files
+# ======================
+Servers/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# OS generated files
+# ======================
+.DS_Store
+Thumbs.db

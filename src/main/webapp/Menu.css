@@ -1,0 +1,105 @@
+@charset "UTF-8";
+
+/* Overall body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fafafa;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+/* Menu container on the left */
+.menu-container {
+    flex: 0 0 320px;
+    max-height: 100vh;
+    overflow-y: auto;
+    padding: 2rem 1rem;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.05);
+    background: #fff;
+    position: sticky;
+    top: 0;
+}
+
+/* Smooth scroll */
+.menu-container::-webkit-scrollbar {
+    width: 8px;
+}
+.menu-container::-webkit-scrollbar-thumb {
+    background: #ff6600;
+    border-radius: 4px;
+}
+.menu-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.menu-container {
+    scroll-behavior: smooth;
+}
+
+/* Menu item card */
+.menu-item {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.menu-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(255,102,0,0.1);
+}
+
+/* Image */
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Details */
+.menu-details {
+    padding: 1rem;
+}
+.menu-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+.menu-description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 0.8rem;
+}
+
+/* Price, ratings, time */
+.menu-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #444;
+    margin-bottom: 1rem;
+}
+.menu-meta span:first-child {
+    color: #ff6600;
+    font-weight: bold;
+}
+
+/* Add to cart button */
+.add-to-cart {
+    display: inline-block;
+    background: #ff6600;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+.add-to-cart:hover {
+    background: #ff8800;
+}

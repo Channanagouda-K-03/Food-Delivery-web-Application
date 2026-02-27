@@ -1,0 +1,38 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff8f0;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+h1 {
+    text-align: center;
+    color: #fc8019;
+}
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 20px 0;
+}
+.card h2 {
+    margin-bottom: 15px;
+}
+.btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 20px;
+    background: #fc8019;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background: #e56e0b;
+}
